@@ -13,7 +13,7 @@
 <p>
   <img align="left" src="assets/pairshot.png" width="80" height="80" hspace="12" alt="PairShot logo">
   <strong>PairShot</strong><br>
-  <em>Started Apr 2026 · Currently in operation</em><br>
+  <em>Apr–Sep 2026 · Currently in operation</em><br>
   A mobile app for capturing and managing before·after photos in field operations.<br>
   <a href="https://pairshot.nomadlabs.kr/">Website</a> ·
   <a href="https://apps.apple.com/kr/app/id6770494128">App Store</a> ·
