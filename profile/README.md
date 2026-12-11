@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<p align="center">designs, builds, and operates web and mobile products.</p>
+<h3 align="center"><em>designs, builds, and operates customized web and mobile products.</em></h3>
 
 <br>
 
@@ -27,6 +27,16 @@
   <em>Jan–Jul 2026 · Currently in operation</em><br>
   A website that promotes a cleaning business and lets customers request quotes.<br>
   <a href="https://www.cleaningclass.co.kr/">Website</a>
+</p>
+<br clear="all">
+
+
+<p>
+  <img align="left" src="assets/nomadlabs-web.png" width="80" height="80" hspace="12" alt="NomadLabs logo">
+  <strong>NomadLabs Web Platform</strong><br>
+  <em>Started Jan 2026 · Currently in operation</em><br>
+  NomadLabs Official Website.<br>
+  <a href="https://www.nomadlabs.kr/ko">Website</a>
 </p>
 <br clear="all">
 
